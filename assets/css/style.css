@@ -95,6 +95,9 @@ main > h2 { font-size: 27px; margin-top: 42px; }
 .archive-item h3 { margin: 0; font-size: 20px; }
 .archive-item p { color: var(--muted); font-size: 14px; margin: 4px 0 0; }
 .site-footer { margin-top: 84px; padding: 27px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+.footer-content { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.footer-content a { color: var(--muted); }
+.footer-content a:hover { color: var(--accent); }
 
 /* Article reading layout. */
 .post-wrap { width: min(1080px, calc(100% - 40px)); }
@@ -169,3 +172,4 @@ main > h2 { font-size: 27px; margin-top: 42px; }
   .archive-filters { margin-top: 16px; }
 }
 @media (max-width: 520px) { .header-content { min-height: 64px; } .brand span { display: none; } nav { gap: 14px; } .intro { padding: 65px 0 48px; } main > h1 { font-size: 33px; margin-top: 52px; } .archive-item { grid-template-columns: 50px 1fr; gap: 12px; } .archive-category { grid-column: 2; } }
+@media (max-width: 520px) { .footer-content { align-items: flex-start; flex-direction: column; gap: 4px; } }
